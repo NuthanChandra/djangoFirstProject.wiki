@@ -9,3 +9,5 @@ Welcome to the djangoFirstProject wiki!
 * For creating models, go the models.py of the application and create a Class which inherits models.Model. The attributes in this class are equivalent to Column names.
 * python manage.py migrate, python manage.py makemigrations AppTwo, python manage.py migrate
 * Register with admin and run python manage.py createsuperuser
+
+For django forms, checkout this link: https://github.com/nuthanc/basicforms
